@@ -56,7 +56,7 @@ PAWNIO_PUBLICAPI ULONG pawnio_version();
 /// Structure that holds a trusted public key and its length.
 struct trusted_pubkey {
   /// Pointer to the raw public key data.
-  PCUCHAR data;
+  const UCHAR* data;
   /// Length of the public key data in bytes.
   ULONG_PTR len;
 };

@@ -47,6 +47,7 @@
 .code
 
 PUBLIC _dell
+PUBLIC _crdr
 
 _dell PROC FRAME
     push rbx

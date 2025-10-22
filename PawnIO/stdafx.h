@@ -49,6 +49,13 @@
 #define INITGUID
 
 #include <ntddk.h>
+#include <ntstrsafe.h>
+
+// Define macro if not already defined by WDK headers
+#ifndef DECLARE_CONST_UNICODE_STRING
+#define DECLARE_CONST_UNICODE_STRING(_variablename, _string) \
+  extern const __declspec(selectany) UNICODE_STRING _variablename = RTL_CONSTANT_STRING(_string)
+#endif
 
 #include <intrin.h>
 #include <bcrypt.h>
